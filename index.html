@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية | Privacy Policy — شركة مصدر للحلول التقنية</title>
+  <meta name="description" content="Official Privacy Policy for Masdar Software Solutions residential complex applications (Alyasser, Empire Diamond City, Alrawabi, and Masdar Platform)." />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+    :root {
+      --primary: #1a1997;
+      --primary-light: #eef2ff;
+      --accent: #257a90;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Tajawal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1a1997 55%, #257a90 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(26, 25, 151, 0.16);
+    }
+
+    .brand-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 15px;
+      max-width: 720px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+      font-size: 13px;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 10px;
+    }
+
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+      background: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(8px);
+      padding: 10px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--primary);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .nav-pill:hover,
+    .nav-pill.primary {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    .section-header h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .lang-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 22px 0 10px;
+    }
+
+    p {
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    ul, ol {
+      padding-inline-start: 22px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+
+    .app-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .app-item .app-name {
+      font-weight: 800;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .app-item .app-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      color: var(--accent);
+      word-break: break-all;
+      direction: ltr;
+      text-align: start;
+    }
+
+    .highlight-box {
+      background: var(--success-bg);
+      border: 1px solid #a7f3d0;
+      color: var(--success-text);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-weight: 500;
+    }
+
+    .deletion-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+
+    .deletion-box h4 {
+      color: #9a3412;
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .en-section {
+      direction: ltr;
+      text-align: left;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 26px 18px;
+      }
+      .hero h1 {
+        font-size: 22px;
+      }
+      .card {
+        padding: 20px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand-badge">شركة مصدر للحلول التقنية وتطوير البرمجيات | Masdar Software Solutions</div>
+      <h1>سياسة الخصوصية | Privacy Policy</h1>
+      <p>
+        الوثيقة الرسمية المعتمدة لسياسة الخصوصية وحماية البيانات لكافة تطبيقات المجمعات السكنية المطوّرة والمشغّلة بواسطة شركة مصدر للحلول التقنية وتطوير البرمجيات.
+      </p>
+      <div class="meta-row">
+        <span class="meta-pill">آخر تحديث / Last Updated: 2026</span>
+        <span class="meta-pill">الموقع الرسمي: masdar.company</span>
+        <span class="meta-pill">البريد: info@masdar.company</span>
+      </div>
+    </header>
+
+    <nav class="nav-bar" aria-label="Quick navigation">
+      <a class="nav-pill primary" href="#ar">النسخة العربية</a>
+      <a class="nav-pill" href="#en">English Version</a>
+      <a class="nav-pill" href="#account-deletion">حذف الحساب / Account Deletion</a>
+    </nav>
+
+    <!-- ARABIC PRIVACY POLICY -->
+    <section id="ar" class="card" lang="ar" dir="rtl">
+      <div class="section-header">
+        <h2>سياسة الخصوصية وحماية البيانات</h2>
+        <span class="lang-tag">العربية</span>
+      </div>
+
+      <p>
+        تلتزم <strong>شركة مصدر للحلول التقنية وتطوير البرمجيات</strong> (المشار إليها لاحقاً بـ "مصدر" أو "نحن") بحماية خصوصية مستخدمي تطبيقات منصة مصدر لإدارة المجمعات السكنية والخدمات العقارية. توضح هذه السياسة كيفية جمع البيانات الشخصية واستخدامها وحمايتها عند استخدامك لأي من تطبيقاتنا على أجهزة Android وiOS.
+      </p>
+
+      <h3>1. التطبيقات المشمولة بهذه السياسة</h3>
+      <p>تسري سياسة الخصوصية هذه على جميع التطبيقات الرسمية المنشورة والمشغّلة عبر منصة مصدر، وتشمل على وجه الخصوص:</p>
+      <div class="apps-grid">
+        <div class="app-item">
+          <div class="app-name">مجموعة الياسر (Alyasser Platform)</div>
+          <div class="app-id">masdar.platform.alyasser.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">مدينة دايموند (Empire Diamond City)</div>
+          <div class="app-id">masdar.platform.empirediamond.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">مجموعة الروابي (Alrawabi Platform)</div>
+          <div class="app-id">masdar.platform.alrawabi.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">تطبيقات المجمعات الأخرى ضمن منصة مصدر</div>
+          <div class="app-id">masdar.platform.*.platform</div>
+        </div>
+      </div>
+
+      <h3>2. البيانات التي نقوم بجمعها</h3>
+      <ul>
+        <li><strong>بيانات الحساب والملف الشخصي:</strong> الاسم الكامل، رقم الهاتف، البريد الإلكتروني، بيانات الوحدة السكنية أو العنوان داخل المجمع، والصورة الشخصية الاختيارية.</li>
+        <li><strong>بيانات المصادقة والدخول:</strong> رموز التحقق عبر الهاتف أو البريد الإلكتروني، أو بيانات التسجيل المعتمدة عبر Google Sign-In أو Sign in with Apple (الاسم والبريد الإلكتروني ومعرف الحساب).</li>
+        <li><strong>المحتوى والطلبات المقدمة من المستخدم:</strong> طلبات الصيانة، الشكاوى، تصاريح الزوار، حجوزات المرافق الخدمية، الإيصالات، المرفقات، والتفاعلات مع المنشورات والإعلانات.</li>
+        <li><strong>البيانات التقنية والجهاز:</strong> رمز إشعارات الجهاز (FCM Token)، نوع الجهاز، إصدار نظام التشغيل، وإصدار التطبيق لأغراض الأداء واستقرار الخدمة وتشخيص الأعطال.</li>
+      </ul>
+
+      <h3>3. أذونات التطبيق والغرض منها</h3>
+      <ul>
+        <li><strong>الكاميرا (CAMERA):</strong> لالتقاط الصور وإرفاقها في الملف الشخصي أو طلبات الصيانة أو الإيصالات والمنشورات، وكذلك لمسح رموز QR/الباركود الخاصة بتصاريح الزوار والتحقق.</li>
+        <li><strong>الصور والملفات (Photos / Storage):</strong> لاختيار ورفع صور أو مستندات محفوظة على جهازك عند إرسال الطلبات أو تحديث الصورة الشخصية أو حفظ التقارير.</li>
+        <li><strong>الموقع الجغرافي (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> لعرض وتحديث موقع الوحدة السكنية أو المشروع على الخريطة، والتحقق من العنوان، وتسهيل التوجيه إلى مواقع المشاريع.</li>
+        <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإرسال التنبيهات الفورية الخاصة بتحديثات الصيانة، الفواتير، تصاريح الزوار، والإعلانات المهمة في المجمع.</li>
+      </ul>
+
+      <h3>4. خدمات الطرف الثالث</h3>
+      <p>قد تستخدم التطبيقات خدمات موثوقة من أطراف ثالثة لتشغيل الميزات الأساسية، بما في ذلك:</p>
+      <ul>
+        <li><strong>Firebase (Authentication &amp; Cloud Messaging):</strong> لإدارة المصادقة وإرسال الإشعارات الفورية.</li>
+        <li><strong>Google Sign-In وSign in with Apple:</strong> لتسجيل الدخول الآمن بناءً على اختيار المستخدم.</li>
+        <li><strong>تطبيقات الخرائط والملاحة:</strong> لفتح موقع المشروع أو الوحدة السكنية عند طلب التوجيه.</li>
+      </ul>
+
+      <h3>5. كيف نستخدم البيانات ومشاركتها</h3>
+      <div class="highlight-box">
+        نلتزم التزاماً صارماً بعدم بيع أو تأجير بياناتك الشخصية لأي جهة خارجية أو طرف ثالث تحت أي ظرف من الظروف.
+      </div>
+      <ul>
+        <li>تُستخدم البيانات حصراً لتشغيل خدمات المجمع السكني، وتنفيذ طلبات السكان، والتحقق من الهوية، وتقديم الدعم الفني، وإرسال الإشعارات الخدمية.</li>
+        <li>لا تتم مشاركة البيانات إلا مع إدارة المجمع السكني المعني لتنفيذ الخدمة المطلوبة، أو مع مزودي البنية التحتية السحابية اللازمين لتشغيل المنصة، أو عند وجود التزام قانوني رسمي.</li>
+      </ul>
+
+      <h3>6. أمن وحماية البيانات</h3>
+      <p>
+        تتم حماية جميع الاتصالات بين التطبيق والخوادم عبر تشفير <strong>HTTPS/TLS</strong>، مع حفظ رموز الجلسة بشكل آمن على الجهاز، وتطبيق ضوابط وصول وصلاحيات صارمة لضمان عدم اطلاع أي طرف غير مخوّل على بياناتك.
+      </p>
+
+      <div id="account-deletion" class="deletion-box">
+        <h4>7. الاحتفاظ بالبيانات وحذف الحساب (Account Deletion)</h4>
+        <p>يمكنك طلب حذف حسابك وبياناتك الشخصية في أي وقت من خلال:</p>
+        <ol>
+          <li>فتح التطبيق والانتقال إلى <strong>الإعدادات / الملف الشخصي (Settings / Profile)</strong>.</li>
+          <li>اختيار <strong>"حذف الحساب" (Delete Account)</strong> وتأكيد الطلب.</li>
+          <li>أو التواصل المباشر معنا عبر البريد الإلكتروني: <a href="mailto:info@masdar.company">info@masdar.company</a>.</li>
+        </ol>
+        <p>
+          عند تأكيد الحذف، يتم حذف بياناتك الشخصية المرتبطة بالحساب، وقد يتم الاحتفاظ مؤقتاً ببعض السجلات المالية أو الأمنية فقط بالقدر الذي تفرضه القوانين والأنظمة المعمول بها أو متطلبات التدقيق والأمان.
+        </p>
+      </div>
+
+      <h3>8. خصوصية الأطفال</h3>
+      <p>
+        تطبيقاتنا مخصصة لإدارة المجمعات السكنية والخدمات العقارية وليست موجهة للأطفال دون سن <strong>13 عاماً</strong>، ولا نجمع عن قصد بيانات شخصية من الأطفال.
+      </p>
+
+      <h3>9. التحديثات والتواصل</h3>
+      <p>
+        قد نقوم بتحديث هذه السياسة دورياً لمواكبة التطورات التقنية أو القانونية، وتُعد النسخة المنشورة على هذه الصفحة هي المرجع المعتمد. للتواصل والاستفسار:
+      </p>
+      <ul>
+        <li>المطور: <strong>شركة مصدر للحلول التقنية وتطوير البرمجيات</strong></li>
+        <li>الموقع الإلكتروني: <a href="https://masdar.company" target="_blank" rel="noopener">https://masdar.company</a></li>
+        <li>البريد الإلكتروني: <a href="mailto:info@masdar.company">info@masdar.company</a></li>
+      </ul>
+    </section>
+
+    <!-- ENGLISH PRIVACY POLICY -->
+    <section id="en" class="card en-section" lang="en" dir="ltr">
+      <div class="section-header">
+        <h2>Privacy Policy</h2>
+        <span class="lang-tag">English</span>
+      </div>
+
+      <p>
+        <strong>Masdar Software Solutions</strong> ("Masdar", "we", "our", or "us") is committed to protecting the privacy and personal data of users across all residential complex and real estate applications built and operated on the Masdar Platform for Android and iOS.
+      </p>
+
+      <h3>1. Applications Covered by This Policy</h3>
+      <p>This Privacy Policy applies to all official residential complex applications developed and operated by Masdar Software Solutions, including:</p>
+      <div class="apps-grid">
+        <div class="app-item">
+          <div class="app-name">Alyasser Platform</div>
+          <div class="app-id">masdar.platform.alyasser.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">Empire Diamond City</div>
+          <div class="app-id">masdar.platform.empirediamond.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">Alrawabi Platform</div>
+          <div class="app-id">masdar.platform.alrawabi.platform</div>
+        </div>
+        <div class="app-item">
+          <div class="app-name">Other Masdar Platform Complexes</div>
+          <div class="app-id">masdar.platform.*.platform</div>
+        </div>
+      </div>
+
+      <h3>2. Information We Collect</h3>
+      <ul>
+        <li><strong>Account &amp; Profile Information:</strong> Full name, phone number, email address, residential unit/address details, and optional profile photo.</li>
+        <li><strong>Authentication Data:</strong> Verification codes via phone/email, or basic profile data when using Google Sign-In or Sign in with Apple (name, email, and provider ID).</li>
+        <li><strong>User-Submitted Content:</strong> Maintenance requests, complaints, visitor passes, facility bookings, payment receipts/attachments, and interactions with posts or announcements.</li>
+        <li><strong>Device &amp; Technical Information:</strong> Push notification token (FCM), device model, OS version, app version, and diagnostic logs to maintain service reliability.</li>
+      </ul>
+
+      <h3>3. App Permissions &amp; How They Are Used</h3>
+      <ul>
+        <li><strong>Camera (CAMERA):</strong> Used to capture and attach photos for your profile, maintenance requests, receipts, posts, and to scan QR/barcodes for visitor passes and verification.</li>
+        <li><strong>Photos / Storage:</strong> Used to select and upload saved images or documents for service requests, profile pictures, or reports.</li>
+        <li><strong>Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> Used to display and update your residential unit location on the map, verify your address, and navigate to project sites.</li>
+        <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used to deliver real-time updates for maintenance, billing, visitor passes, and important complex announcements.</li>
+      </ul>
+
+      <h3>4. Third-Party Services</h3>
+      <p>Our apps integrate trusted third-party services strictly to deliver core functionality:</p>
+      <ul>
+        <li><strong>Firebase (Authentication &amp; Cloud Messaging):</strong> For secure authentication and push notification delivery.</li>
+        <li><strong>Google Sign-In &amp; Sign in with Apple:</strong> For optional single sign-on authentication.</li>
+        <li><strong>Maps &amp; Navigation Apps:</strong> For opening directions to residential units or project locations.</li>
+      </ul>
+
+      <h3>5. How We Use &amp; Share Data</h3>
+      <div class="highlight-box">
+        We strictly commit that we never sell, rent, or trade your personal data to third parties under any circumstances.
+      </div>
+      <ul>
+        <li>Data is used solely to operate residential complex services, process resident requests, verify identity, provide customer support, and send essential notifications.</li>
+        <li>Data is shared only with the authorized management of your residential complex, essential cloud hosting providers operating the platform, or where required by applicable law.</li>
+      </ul>
+
+      <h3>6. Data Security</h3>
+      <p>
+        All communication between our apps and backend servers is encrypted in transit using <strong>HTTPS/TLS</strong>. Session tokens are stored securely, and strict role-based access controls protect user information from unauthorized access.
+      </p>
+
+      <div class="deletion-box">
+        <h4>7. Data Retention &amp; Account Deletion</h4>
+        <p>You may request deletion of your account and personal data at any time by:</p>
+        <ol>
+          <li>Opening the app and navigating to <strong>Profile / Settings</strong>.</li>
+          <li>Selecting <strong>"Delete Account"</strong> and confirming your request.</li>
+          <li>Or contacting us directly at <a href="mailto:info@masdar.company">info@masdar.company</a>.</li>
+        </ol>
+        <p>
+          Upon confirmation, your personal account data is deleted. Certain financial, audit, or security logs may be retained temporarily only when required by applicable legal or security obligations.
+        </p>
+      </div>
+
+      <h3>8. Children's Privacy</h3>
+      <p>
+        Our applications are intended for residential complex management and are not directed to children under the age of <strong>13</strong>. We do not knowingly collect personal information from children.
+      </p>
+
+      <h3>9. Policy Updates &amp; Contact Information</h3>
+      <p>
+        We may update this Privacy Policy periodically to reflect technical or legal changes. Any updates take effect upon publication on this page. For questions or privacy requests, please contact:
+      </p>
+      <ul>
+        <li>Developer: <strong>Masdar Software Solutions (شركة مصدر للحلول التقنية وتطوير البرمجيات)</strong></li>
+        <li>Website: <a href="https://masdar.company" target="_blank" rel="noopener">https://masdar.company</a></li>
+        <li>Email: <a href="mailto:info@masdar.company">info@masdar.company</a></li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 شركة مصدر للحلول التقنية وتطوير البرمجيات — Masdar Software Solutions (<a href="https://masdar.company" target="_blank" rel="noopener">masdar.company</a>)
+    </footer>
+  </div>
+</body>
+</html>
