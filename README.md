@@ -8,6 +8,7 @@ Official bilingual (Arabic & English) Privacy Policy hosted on GitHub Pages for 
 - **Alameerat** (`masdar.platform.alameerat.platform`)
 - **Alnakheel** (`masdar.platform.alnakheel.platform`)
 - **Alredha** (`masdar.platform.alredha.platform`)
+- **Empire Downtown** (`masdar.platform.empiredowntown.platform`)
 - Other residential complex applications on the Masdar Platform
 
 Website: https://masdar.company  
