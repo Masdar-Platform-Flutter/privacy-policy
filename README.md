@@ -6,6 +6,8 @@ Official bilingual (Arabic & English) Privacy Policy hosted on GitHub Pages for 
 - **Empire Diamond City** (`masdar.platform.empirediamond.platform`)
 - **Alrawabi Platform** (`masdar.platform.alrawabi.platform`)
 - **Alameerat** (`masdar.platform.alameerat.platform`)
+- **Alnakheel** (`masdar.platform.alnakheel.platform`)
+- **Alredha** (`masdar.platform.alredha.platform`)
 - Other residential complex applications on the Masdar Platform
 
 Website: https://masdar.company  
